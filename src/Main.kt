@@ -1,14 +1,22 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 fun main() {
-    val name = "Kotlin"
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    println("Hello, " + name + "hi")
+    print("Введите 1-ое число: ")
+    val chast01 = readln()
+    print("Введите 2-ое число: ")
+    val chast02 = readln()
 
-    for (i in 1..5) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        println("i = $i")
+    var chetnechet = false
+
+    val glue01 = chast01 + chast02
+    if (glue01.toInt() % 2 == 1) {
+        println("Нечётное число - $glue01 ")
+        chetnechet = true
+    }
+    val glue02 = chast02 + chast01
+    if (glue02.toInt() % 2 == 1) {
+        println("Нечётное число - $glue02 ")
+        chetnechet = true
+    }
+    if (!chetnechet) {
+        println("Нечётное число невозможно создать")
     }
 }
